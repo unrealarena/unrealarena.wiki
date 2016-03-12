@@ -1,5 +1,3 @@
-# Naming Conventions
-
 Release:
 
 ```
