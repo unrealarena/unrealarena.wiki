@@ -1,17 +1,11 @@
-Release:
+Packaging a _release_ :
 
-```
-map-campgrounds_0.1.pk3
-```
+`map-campgrounds_0.1.pk3`
 
-Snapshot:
+Packaging a _snapshot_ :
 
-```
-map-campgrounds_0.1-1.pk3
-```
+`map-campgrounds_0.1-1.pk3`
 
-Preview:
+Packaging a _preview_ :
 
-```
-map-campgrounds_0.1+201512312359.pk3  (time in UTC)
-```
+`map-campgrounds_0.1+201512312359.pk3  (time in UTC)`
