@@ -1,6 +1,7 @@
 #### Help
 
 - [[Run Instructions]]
+- [[Logs]]
 
 
 #### Contributing
