@@ -4,6 +4,7 @@
 
 - pro-q3dm6 "The Campgrounds II" [DM/TDM/1v1]
 - pro-q3dm13 "Lost World II" [DM/TDM/1v1]
+- q3dm14 "Grim Dungeons" [DM/TDM]
 - q3ctf4 "Space CTF" [CTF]
 - q3w2 "Courtyard Conundrum" [CTF]
 - q3wcp1 "Japanese Castles" [CTF]
