@@ -3,6 +3,9 @@
 ### Quake III Arena
 
 - pro-q3dm6 "The Campgrounds II" [DM/TDM/1v1]
+- pro-q3dm13 "Lost World II" [DM/TDM/1v1]
+- q3ctf4 "Space CTF" [CTF]
+- q3w2 "Courtyard Conundrum" [CTF]
 - q3wcp1 "Japanese Castles" [CTF]
 - q3wcp9 "Spider Crossings" [CTF]
 - hub3aeroq3 "Aerowalk" [1v1]
