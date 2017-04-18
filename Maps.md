@@ -3,7 +3,7 @@
 ### Quake III Arena
 
 - pro-q3dm6 "The Campgrounds II" [DM/TDM/1v1]
-- pro-q3dm13 "Lost World II" [DM/TDM/1v1]
+- q3dm13 "Lost World" [DM/TDM/1v1]
 - q3dm14 "Grim Dungeons" [DM/TDM]
 - q3ctf4 "Space CTF" [CTF]
 - q3w2 "Courtyard Conundrum" [CTF]
@@ -15,4 +15,7 @@
 ### Unreal Tournament
 
 - DM-Deck16][ "Deck16][" [DM/1v1]
+- DM-Codex "Codex of Wisdom" [DM/1v1]
+- DM-Agoni "The Pit of Agony" [DM/1v1]
+- DM-Liandri "Liandri Central Core" [DM/1v1]
 - CTF-Face "Facing Worlds" [CTF]
