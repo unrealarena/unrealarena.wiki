@@ -14,8 +14,8 @@
 
 ### Unreal Tournament
 
-- DM-Deck16][ "Deck16][" [DM/1v1]
-- DM-Codex "Codex of Wisdom" [DM/1v1]
-- DM-Agoni "The Pit of Agony" [DM/1v1]
-- DM-Liandri "Liandri Central Core" [DM/1v1]
+- DM-Deck16][ "Deck16][" [DM/TDM/1v1]
+- DM-Codex "Codex of Wisdom" [DM/TDM/1v1]
+- DM-Agoni "The Pit of Agony" [DM/TDM/1v1]
+- DM-Liandri "Liandri Central Core" [DM/TDM/1v1]
 - CTF-Face "Facing Worlds" [CTF]
