@@ -18,4 +18,7 @@
 - DM-Codex "Codex of Wisdom" [DM/TDM/1v1]
 - DM-Agoni "The Pit of Agony" [DM/TDM/1v1]
 - DM-Liandri "Liandri Central Core" [DM/TDM/1v1]
+- DM-Tempest "Tempest" [DM/TDM]
+- DM-Mojo][ "Mojo][" [DM/TDM]
+- DM-Nitro "Nitro Processing Facility" [DM/TDM]
 - CTF-Face "Facing Worlds" [CTF]
