@@ -4,7 +4,7 @@ The default location varies depending on the OS:
 
 - Linux
 
-`~/.unrealarena/daemon.log`
+`~/.local/share/unrealarena/daemon.log`
 
 - OS X
 
