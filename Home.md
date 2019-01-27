@@ -3,7 +3,7 @@
 - [[Run Instructions]]
 - [[Logs]]
 
-#### Datasheets
+#### Documentation
 
 - [[Q player]]
 
