@@ -3,11 +3,11 @@
 - [[Run Instructions]]
 - [[Logs]]
 
-#### Documentation
-
-- [[Q player]]
-
 #### Contributing
 
 - [[Naming Conventions]]
 - [[Maps]]
+
+#### Documentation
+
+- [[Q player]]
