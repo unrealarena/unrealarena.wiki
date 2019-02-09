@@ -8,15 +8,15 @@ This is the character that plays in the Q team.
 
 ### Size
 
-Standing: **30x30x56**
+Standing: **30.000**x**30.000**x**56.000**
 
-Crouched: **30x30x40**
+Crouched: **30.000**x**30.000**x**40.000**
 
 ### View (muzzle)
 
-Standing: **50**
+Standing: **50.000**
 
-Crouched: **36**
+Crouched: **36.000**
 
 ### Movement
 
