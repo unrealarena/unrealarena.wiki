@@ -1,1 +1,35 @@
 ![q](https://user-images.githubusercontent.com/121525/51804654-c8ef3900-225b-11e9-95f1-2541f0086965.png)
+
+## Description
+
+This is the character that plays in the Q team.
+
+## Datasheet
+
+### Size
+
+Standing: **30x30x56**
+
+Crouched: **30x30x40**
+
+### View (muzzle)
+
+Standing: **50**
+
+Crouched: **36**
+
+### Movement
+
+Max running speed (u/s): **320.000**
+
+Max walking speed (u/s): **161.260**
+
+Max crawling speed (u/s): **80.000**
+
+Max jump height: **66.500**
+
+Max step height: **18.000**
+
+Max walking slope: **45.500**
+
+Max jump out of water: **18.875**
