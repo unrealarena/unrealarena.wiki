@@ -1,6 +1,6 @@
 Since there are no menus for now, you have to use the *console* in order to control your game client.
 
-First open it using `~` (or alternatively `Shift + ESC`).
+First open it using `~` (or alternatively `Shift + Esc`).
 
 Then type:
 
