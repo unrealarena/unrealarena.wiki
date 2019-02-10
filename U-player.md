@@ -10,7 +10,7 @@ This is the character that plays in the U team.
 
 Standing: **27.200**x**27.200**x**66.400**
 
-Crouched: **27.200**x**27.200**x**42.400** (original 66.400)
+Crouched: **27.200**x**27.200**x**42.400** (*66.400)
 
 ### View (muzzle)
 
