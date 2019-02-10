@@ -6,7 +6,7 @@ This is the character that plays in the Q team.
 
 ## Datasheet
 
-### Size
+### Size (hitbox)
 
 Standing: **30.000**x**30.000**x**56.000**
 
@@ -30,6 +30,6 @@ Max jump height: **66.500**
 
 Max step height: **18.000**
 
-Max walking slope: **45.500**
-
 Max jump out of water: **18.875**
+
+Max walking slope: **45.500**
