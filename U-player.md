@@ -6,7 +6,7 @@ This is the character that plays in the U team.
 
 ## Datasheet
 
-### Size
+### Size (hitbox)
 
 Standing: **27.200**x**27.200**x**66.400**
 
